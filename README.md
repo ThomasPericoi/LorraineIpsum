@@ -1,4 +1,4 @@
-![Logo de Lorraine Ipsum](source/img/favicon.png)
+![Logo de Lorraine Ipsum](source/img/flag-of-lorraine.svg)
 
 # Lorraine Ipsum
 
